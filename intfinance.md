@@ -54,7 +54,7 @@ Part IV. RECENT RESEARCH ON INTERNATIONAL FINANCE (OPTIONAL PRESENTATIONS)
 **Problem set 2:** due date 10/1 <a href="https://cagranados.github.io/files/intfinfall26/ps2_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps2_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Problem set 3:** due date 10/17 <a href="https://cagranados.github.io/files/intfinfall26/ps3_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps3_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Problem set 4:** due date 11/2 <a href="https://cagranados.github.io/files/intfinfall26/ps4_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps4_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
-**Problem set 5:** due date 11/30 <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin.pdf"><u>[Problem Set]</u></a> <!-- <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> --> 
+**Problem set 5:** due date <s><font color="grey">11/30</font></s> <font color="grey">12/6</font> <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin.pdf"><u>[Problem Set]</u></a> <!-- <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> --> 
 
 **Midterm 1:** 10/1 <a href="https://cagranados.github.io/files/intfinfall26/midterm1_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Midterm 2:** 11/5 <a href="https://cagranados.github.io/files/intfinfall26/midterm2_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
@@ -65,8 +65,8 @@ Part IV. RECENT RESEARCH ON INTERNATIONAL FINANCE (OPTIONAL PRESENTATIONS)
 ### Lectures and detailed outline: 
 (this is updated on a regular basis)
 
-**Now:** The Gold Standard \
-**Next:** Central Bank Balance Sheet and Currency Crises
+**Now:** Final presentations \
+**Next:** Final exam (12/15)
 
 Lecture 1: <a href="https://cagranados.github.io/files/intfinfall26/L1_part1_Intro.pdf"><u>[Slides]</u></a> 
 
