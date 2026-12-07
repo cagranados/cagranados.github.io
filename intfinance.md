@@ -96,7 +96,8 @@ Lecture 9: <a href="https://cagranados.github.io/files/intfinfall26/L9_part3_ERP
 Deadline for opting to present: <font color="black"> October 8th </font>
 
 Description: <a href="https://cagranados.github.io/files/intfinfall26/OptionalPresentationIntFin.pdf"><u>[pdf]</u></a> \
-Schedule: <a href="https://cagranados.github.io/files/intfinfall26/FinalPresentations_schedule.pdf"><u>[pdf]</u></a> 
+Schedule: <a href="https://cagranados.github.io/files/intfinfall26/FinalPresentations_schedule.pdf"><u>[pdf]</u></a> \ 
+Presentations: <a href="https://cagranados.github.io/files/intfinfall26/1_GroupPresent.pdf"><u>[Slides 1]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/2_GroupPresent.pdf"><u>[Slides 2]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/3_GroupPresent.pdf"><u>[Slides 3]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/4_GroupPresent.pptx"><u>[Slides 4]</u></a>
 
 > **Date:** 12/3 <!--  - (around the last weeks of the term. All groups must be ready to present on the first day) -->
 
