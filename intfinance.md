@@ -54,7 +54,7 @@ Part IV. RECENT RESEARCH ON INTERNATIONAL FINANCE (OPTIONAL PRESENTATIONS)
 **Problem set 2:** due date 10/1 <a href="https://cagranados.github.io/files/intfinfall26/ps2_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps2_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Problem set 3:** due date 10/17 <a href="https://cagranados.github.io/files/intfinfall26/ps3_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps3_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Problem set 4:** due date 11/2 <a href="https://cagranados.github.io/files/intfinfall26/ps4_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps4_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
-**Problem set 5:** due date <s><font color="grey">11/30</font></s> <font color="grey">12/6</font> <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin.pdf"><u>[Problem Set]</u></a> <!-- <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> --> 
+**Problem set 5:** due date <s><font color="grey">11/30</font></s> <font color="grey">12/6</font> <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin.pdf"><u>[Problem Set]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/ps5_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> 
 
 **Midterm 1:** 10/1 <a href="https://cagranados.github.io/files/intfinfall26/midterm1_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
 **Midterm 2:** 11/5 <a href="https://cagranados.github.io/files/intfinfall26/midterm2_IntFin_AnsKey.pdf"><u>[Answer Key]</u></a> \
@@ -96,7 +96,7 @@ Lecture 9: <a href="https://cagranados.github.io/files/intfinfall26/L9_part3_ERP
 Deadline for opting to present: <font color="black"> October 8th </font>
 
 Description: <a href="https://cagranados.github.io/files/intfinfall26/OptionalPresentationIntFin.pdf"><u>[pdf]</u></a> \
-Schedule: <a href="https://cagranados.github.io/files/intfinfall26/FinalPresentations_schedule.pdf"><u>[pdf]</u></a> \ 
+Schedule: <a href="https://cagranados.github.io/files/intfinfall26/FinalPresentations_schedule.pdf"><u>[pdf]</u></a> \
 Presentations: <a href="https://cagranados.github.io/files/intfinfall26/1_GroupPresent.pdf"><u>[Slides 1]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/2_GroupPresent.pdf"><u>[Slides 2]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/3_GroupPresent.pdf"><u>[Slides 3]</u></a> <a href="https://cagranados.github.io/files/intfinfall26/4_GroupPresent.pptx"><u>[Slides 4]</u></a>
 
 > **Date:** 12/3 <!--  - (around the last weeks of the term. All groups must be ready to present on the first day) -->
